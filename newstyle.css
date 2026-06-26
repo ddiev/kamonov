@@ -1,0 +1,325 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    overflow-x: hidden;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    position: sticky;
+    top: 0;
+    background: rgb(255, 255, 255);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgb(3, 1, 1);
+    z-index: 100;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    flex-grow: 1;
+}
+
+.orderbutton {
+    background-color: rgb(76, 0, 255);
+    border-radius: 30px;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    padding: 10px 30px;
+    font-size: 20px;
+}
+
+li {
+    font-size: 20px;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+.main-wrapper {
+    padding: 20px 5%;
+}
+
+.main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(158, 158, 51);
+    margin-top: 20px;
+    padding: 40px;
+    border-radius: 20px;
+    gap: 20px;
+}
+
+.main div {
+    flex: 1;
+}
+
+.main h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.main p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.main-dog {
+    width: 40%;
+    height: auto;
+    object-fit: contain;
+}
+
+.order {
+    background-color: rgb(97, 83, 20);
+    border-radius: 30px;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    padding: 12px 30px;
+    font-size: 15px;
+    display: inline-block;
+}
+
+.main-svg1 {
+    width: 5%;
+    display: block;
+    margin: 20px 0;
+}
+
+.main21 {
+    font-size: 24px;
+    font-weight: bold;
+    margin: 30px 0;
+    text-align: center;
+}
+
+.CNN {
+    background-color: rgb(116, 126, 126);
+    border-radius: 20px;
+    padding: 40px;
+    color: rgb(255, 255, 255);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.cnn-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    flex: 1;
+}
+
+.CNN h2 {
+    margin-bottom: 10px;
+}
+
+.maindog {
+    width: 25%;
+    height: auto;
+    object-fit: contain;
+}
+
+.zapics {
+    font-size: 15px;
+    background-color: rgb(163, 105, 218);
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: rgb(255, 255, 255);
+    margin: 40px 5%;
+    padding: 40px;
+    gap: 20px;
+}
+
+.iii {
+    background-color: rgb(0, 255, 179);
+    border-radius: 30px;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    padding: 12px 30px;
+    font-size: 15px;
+    white-space: nowrap;
+}
+
+.yo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 40px 5%;
+    padding: 40px;
+    background-color: #f9f9f9;
+    border-radius: 20px;
+    gap: 20px;
+}
+
+.yo h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.yo p {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.aaaa {
+    width: 20%;
+    transform: scaleX(-1);
+    height: auto;
+}
+
+.adv {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin: 40px 5%;
+}
+
+.adv div {
+    flex: 1;
+    text-align: center;
+    padding: 20px;
+    background: #f1f1f1;
+    border-radius: 15px;
+}
+
+.adv img {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 1024px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .nav-container {
+        flex-direction: column;
+        gap: 15px;
+        width: 100%;
+    }
+
+    ul {
+        gap: 20px;
+    }
+
+    .main {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 20px;
+    }
+
+    .main-dog {
+        width: 60%;
+    }
+
+    .cnn-content {
+        grid-template-columns: 1fr;
+    }
+
+    .maindog {
+        width: 35%;
+    }
+
+    .zapics {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 20px;
+    }
+
+    .yo {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .aaaa {
+        width: 40%;
+    }
+
+    .adv {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .adv div {
+        flex: 1 1 calc(50% - 20px);
+    }
+}
+
+@media (max-width: 768px) {
+    ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .orderbutton {
+        font-size: 16px;
+        padding: 8px 20px;
+    }
+
+    .main h1 {
+        font-size: 28px;
+    }
+
+    .main p {
+        font-size: 16px;
+    }
+
+    .main-dog {
+        width: 80%;
+    }
+
+    .CNN {
+        flex-direction: column;
+        padding: 30px 20px;
+    }
+
+    .maindog {
+        width: 60%;
+    }
+
+    .yo h2 {
+        font-size: 26px;
+    }
+
+    .yo p {
+        font-size: 16px;
+    }
+
+    .aaaa {
+        width: 60%;
+    }
+
+    .adv div {
+        flex: 1 1 100%;
+    }
+}
